@@ -1,0 +1,15 @@
+[
+    {"product": "manzana", "price": 35},
+    {"product": "platano", "price": 21},
+    {"product": "naranja", "price": 25},
+    {"product": "uva", "price": 41},
+    {"product": "melon", "price": 38},
+    {"product": "sandia", "price": 45},
+    {"product": "jicama", "price": 15},
+    {"product": "papaya", "price": 22},
+    {"product": "mandarina", "price": 36},
+    {"product": "coco", "price": 19},
+    {"product": "limon", "price": 12},
+    {"product": "mango", "price": 52}
+
+]

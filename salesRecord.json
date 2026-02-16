@@ -1,0 +1,15 @@
+[
+    {"product": "manzana", "quantity": 3},
+    {"product": "platano", "quantity": 4},
+    {"product": "naranja", "quantity": 2},
+    {"product": "uva", "quantity": 5},
+    {"product": "melon", "quantity": 3},
+    {"product": "sandia", "quantity": 1},
+    {"product": "jicama", "quantity": 6},
+    {"product": "papaya", "quantity": 4},
+    {"product": "mandarina", "quantity": 8},
+    {"product": "coco", "quantity": 2},
+    {"product": "limon", "quantity": 5},
+    {"product": "mango", "quantity": 3}
+
+]
